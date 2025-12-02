@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #fff;
+        height: 100vh;
+        display: flex;
+    }
+
+    .left {
+        width: 60%;
+        height: 100vh;
+        background: url("unnamed.jpg") no-repeat center center;
+        background-size: cover;
+        border-top-right-radius: 30px;
+        border-bottom-right-radius: 30px;
+    }
+
+    .right {
+        width: 40%;
+        padding: 70px 60px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    h2 {
+        font-size: 22px;
+        margin-bottom: 35px;
+    }
+
+    label {
+        font-size: 13px;
+        margin-bottom: 5px;
+        display: block;
+    }
+
+    input {
+        width: 100%;
+        padding: 14px;
+        border-radius: 10px;
+        border: 1px solid #dcdcdc;
+        margin-bottom: 20px;
+        font-size: 14px;
+    }
+
+    .remember {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        margin-bottom: 25px;
+        font-size: 13px;
+    }
+
+    .right a {
+        color: #327af7;
+        font-size: 12px;
+        margin-left: auto;
+        text-decoration: none;
+    }
+
+    .btn-primary {
+        width: 100%;
+        padding: 14px;
+        border: none;
+        border-radius: 10px;
+        background: #0077ff;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        margin-bottom: 20px;
+    }
+
+    .google {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 10px;
+        background: #333;
+        color: white;
+        font-size: 15px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 25px;
+    }
+
+    .google img {
+        width: 22px;
+        height: 22px;
+    }
+
+    .bottom-text {
+        text-align: center;
+        font-size: 13px;
+        color: #555;
+    }
+
+    .bottom-text a {
+        color: #327af7;
+        text-decoration: none;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="left"></div>
+
+<div class="right">
+    <h2>Nice to see you again</h2>
+
+    <label>Login</label>
+    <input type="text" placeholder="Email or phone number">
+
+    <label>Password</label>
+    <input type="password" placeholder="Enter password">
+
+    <div class="remember">
+        <input type="checkbox">
+        <span>Remember me</span>
+        <a href="#">Forgot password?</a>
+    </div>
+
+    <button class="btn-primary">Sign in</button>
+
+    <button class="google">
+        <img src="pngwing.com.png">
+        Or sign in with Google
+    </button>
+
+    <div class="bottom-text">
+        Dont have an account? <a href="#">Sign up now</a>
+    </div>
+</div>
+
+</body>
+</html>
